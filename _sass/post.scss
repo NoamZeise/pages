@@ -52,16 +52,28 @@ summary {
      border-radius: 0.5rem;
  }
 
- div.sidenote {
-     background-color: #f7fdf3;
-     
-     padding: 1em;
-     padding-left: 4em;
-     padding-right: 4em;
+ // Notes styling
 
+ .post-notes{
+     background-color: #f7fdf3;
      outline: 2px solid #2A2F2B;
      border-radius: 0.5rem;
+     margin: auto;
+     max-width: fit-content;
+     padding-top: 0.2em;
+     padding-bottom: 0.2em;
+     padding-left: 1em;
+     padding-right: 1em;
+ }
+
+ div.sidenote {
+     @extend .post-notes;
+     padding-bottom: 1em;
  }
  .sidenote h3 {
      text-align: center;
+ }
+
+ div.maths-highlight {
+     @extend .post-notes;
  }
